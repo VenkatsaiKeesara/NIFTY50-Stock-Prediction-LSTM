@@ -2,8 +2,8 @@ import axios from "axios";
 import stocksData from "../data/stocksData.json";
 
 // Local FastAPI prediction backend
-export const PRODUCTION_API_URL = "http://127.0.0.1:8000/predict";
-export const PREVIEW_API_URL = "http://127.0.0.1:8000/predict";
+export const PRODUCTION_API_URL = PREDICT_ENDPOINT;
+export const PREVIEW_API_URL = PREDICT_ENDPOINT;
 
 export const PREDICT_ENDPOINT = import.meta.env.VITE_API_BASE_URL
   ? `${import.meta.env.VITE_API_BASE_URL.replace(/\/+$/, "")}/predict`

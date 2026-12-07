@@ -6,7 +6,7 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from tensorflow.keras.models import load_model
+from keras.models import load_model
 
 
 app = FastAPI(
@@ -23,6 +23,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "https://nifty50-stock-dashboard.onrender.com",
         "https://nifty50-stock-prediction-lstm.ai.studio",
         "https://aistudio.google.com",
         "http://localhost:5173",
